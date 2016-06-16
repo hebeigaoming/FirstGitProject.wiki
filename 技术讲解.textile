@@ -1,0 +1,25 @@
+@XmlRootElement(name = "restful")
+public class RestfulXmlVO {
+    String name;
+    int quanlity;
+    public String getName() {
+        return name;
+    }
+    @XmlElement
+    public void setName(String name) {
+        this.name = name;
+    }
+    public int getQuanlity() {
+        return quanlity;
+    }
+    @XmlElement
+    public void setQuanlity(int quanlity) {
+        this.quanlity = quanlity;
+    }
+    public RestfulXmlVO(String name, int quanlity) {
+        this.name = name;
+        this.quanlity = quanlity;
+    }
+    public RestfulXmlVO() {
+    }
+}
